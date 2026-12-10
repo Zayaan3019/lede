@@ -1,0 +1,2046 @@
+{
+ "n_labelled": 210,
+ "bands": [
+  {
+   "band": "0.60-0.70",
+   "n": 30,
+   "same_rate": 0.033,
+   "n_with_overlap": 4,
+   "same_rate_with_overlap": 0.25
+  },
+  {
+   "band": "0.70-0.74",
+   "n": 30,
+   "same_rate": 0.167,
+   "n_with_overlap": 22,
+   "same_rate_with_overlap": 0.136
+  },
+  {
+   "band": "0.74-0.78",
+   "n": 30,
+   "same_rate": 0.333,
+   "n_with_overlap": 27,
+   "same_rate_with_overlap": 0.37
+  },
+  {
+   "band": "0.78-0.82",
+   "n": 30,
+   "same_rate": 0.5,
+   "n_with_overlap": 27,
+   "same_rate_with_overlap": 0.481
+  },
+  {
+   "band": "0.82-0.86",
+   "n": 30,
+   "same_rate": 0.833,
+   "n_with_overlap": 25,
+   "same_rate_with_overlap": 0.84
+  },
+  {
+   "band": "0.86-0.90",
+   "n": 30,
+   "same_rate": 0.867,
+   "n_with_overlap": 30,
+   "same_rate_with_overlap": 0.867
+  },
+  {
+   "band": "0.90-1.00",
+   "n": 30,
+   "same_rate": 1.0,
+   "n_with_overlap": 30,
+   "same_rate_with_overlap": 1.0
+  }
+ ],
+ "thresholds": [
+  {
+   "threshold": 0.74,
+   "overlap_guard": 0.0,
+   "predicted": 150,
+   "precision": 0.707,
+   "recall_in_sample": 0.946
+  },
+  {
+   "threshold": 0.74,
+   "overlap_guard": 0.2,
+   "predicted": 139,
+   "precision": 0.719,
+   "recall_in_sample": 0.893
+  },
+  {
+   "threshold": 0.76,
+   "overlap_guard": 0.0,
+   "predicted": 134,
+   "precision": 0.761,
+   "recall_in_sample": 0.911
+  },
+  {
+   "threshold": 0.76,
+   "overlap_guard": 0.2,
+   "predicted": 123,
+   "precision": 0.78,
+   "recall_in_sample": 0.857
+  },
+  {
+   "threshold": 0.78,
+   "overlap_guard": 0.0,
+   "predicted": 120,
+   "precision": 0.8,
+   "recall_in_sample": 0.857
+  },
+  {
+   "threshold": 0.78,
+   "overlap_guard": 0.2,
+   "predicted": 112,
+   "precision": 0.804,
+   "recall_in_sample": 0.804
+  },
+  {
+   "threshold": 0.8,
+   "overlap_guard": 0.0,
+   "predicted": 101,
+   "precision": 0.891,
+   "recall_in_sample": 0.804
+  },
+  {
+   "threshold": 0.8,
+   "overlap_guard": 0.2,
+   "predicted": 94,
+   "precision": 0.904,
+   "recall_in_sample": 0.759
+  },
+  {
+   "threshold": 0.82,
+   "overlap_guard": 0.0,
+   "predicted": 90,
+   "precision": 0.9,
+   "recall_in_sample": 0.723
+  },
+  {
+   "threshold": 0.82,
+   "overlap_guard": 0.2,
+   "predicted": 85,
+   "precision": 0.906,
+   "recall_in_sample": 0.688
+  },
+  {
+   "threshold": 0.84,
+   "overlap_guard": 0.0,
+   "predicted": 73,
+   "precision": 0.932,
+   "recall_in_sample": 0.607
+  },
+  {
+   "threshold": 0.84,
+   "overlap_guard": 0.2,
+   "predicted": 72,
+   "precision": 0.931,
+   "recall_in_sample": 0.598
+  },
+  {
+   "threshold": 0.86,
+   "overlap_guard": 0.0,
+   "predicted": 60,
+   "precision": 0.933,
+   "recall_in_sample": 0.5
+  },
+  {
+   "threshold": 0.86,
+   "overlap_guard": 0.2,
+   "predicted": 60,
+   "precision": 0.933,
+   "recall_in_sample": 0.5
+  }
+ ],
+ "pairs": [
+  {
+   "a_title": "Is Lebanon\u2019s political system reaching breaking point?",
+   "b_title": "AI\u2019s Jevons paradox may be losing steam",
+   "a_src": "Al Jazeera",
+   "b_src": "TechCrunch",
+   "sim": 0.6418711462635479,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "Gold Prices Fall Amid Inflation Concerns",
+   "b_title": "US Federal Reserve policymakers raised interest rates to combat spiking prices, despite intense pressure from President Donald Trump, who publicly berated the\u2026",
+   "a_src": "The Wall Street Journal",
+   "b_src": "AFP News Agency",
+   "sim": 0.6610205375540041,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "Modi government using delimitation to weaken Opposition; 850-seat Lok Sabha will resemble Chinese legislature: Kharge",
+   "b_title": "Deadly violence has displaced hundreds of thousands of people ahead of elections in Nigeria - even as the election agency conducts dry-run ballots to test its\u2026",
+   "a_src": "The Hindu",
+   "b_src": "AFP News Agency",
+   "sim": 0.603569293873249,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "From stealth technology to engines: How AMCA could boost Indian industry",
+   "b_title": "South Africa wants UPI-like payments system, joint defence manufacturing with India",
+   "a_src": "The Times of India",
+   "b_src": "Mint",
+   "sim": 0.6475744775205639,
+   "same": false,
+   "overlap": 0.14285714285714285
+  },
+  {
+   "a_title": "Kolkata | Cabinet Minister of West Bengal Dr. Shankar Ghosh introduces a resolution under Rule 169 in the West Bengal Assembly, proposing a uniform name\u2026",
+   "b_title": "Election Commission Begins 2-Day Manipur Tour Ahead Of 2027 Assembly Polls",
+   "a_src": "ANI",
+   "b_src": "NDTV",
+   "sim": 0.6064401341998882,
+   "same": false,
+   "overlap": 0.1
+  },
+  {
+   "a_title": "A fast-growing aquatic weed called Hydrilla has taken over parts of Lake Austin. It tangles itself around boat propellers, doesn\u2019t pay rent and refuses to be\u2026",
+   "b_title": "Good morning, Asia. While you were sleeping, our most-read article was about the chip giant\u2019s latest disclosures that show Nvidia is now beset with threats\u2026",
+   "a_src": "The Wall Street Journal",
+   "b_src": "Financial Times",
+   "sim": 0.6081313023723768,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "SC upholds M.P. HC order unseating Congress MLA, declares BJP rival elected",
+   "b_title": "India news Live Updates, 10 December 2026: Kharge accuses Modi government of using delimitation to weaken opposition",
+   "a_src": "The Hindu",
+   "b_src": "The Indian Express",
+   "sim": 0.6170435788944718,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "UGC draft for Nasha Mukt Campus: CCTVs and drug-free zones",
+   "b_title": "Inside the Freakout Over Encryption",
+   "a_src": "The Indian Express",
+   "b_src": "The New York Times",
+   "sim": 0.6364047473200987,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "India\u2019s cyber systems are facing a reckoning driven by AI agents",
+   "b_title": "Delimitation to RJD feuds, Lalu legacy: Rohini Acharya ko gussa kyon aata hai",
+   "a_src": "The Hindu",
+   "b_src": "The Indian Express",
+   "sim": 0.6181230913475874,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "SC upholds M.P. HC order unseating Congress MLA, declares BJP rival elected",
+   "b_title": "Citroen BasaltX: The Rs 16-Lakh SUV People Are Standing For Days To Win",
+   "a_src": "The Hindu",
+   "b_src": "NDTV",
+   "sim": 0.6061803157750487,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "Credit cards, mortgages, savings: How the Fed rate hike could hit American households",
+   "b_title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+   "a_src": "The Times of India",
+   "b_src": "CNBC",
+   "sim": 0.6539549322450645,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "Cyberattack Takes Australia\u2019s Biggest Supermarket Offline",
+   "b_title": "Hacks on water facilities more widespread than previously thought, new research finds",
+   "a_src": "The New York Times",
+   "b_src": "NPR",
+   "sim": 0.6057582807174847,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
+   "b_title": "US Federal Reserve policymakers raised interest rates to combat spiking prices, despite intense pressure from President Donald Trump, who publicly berated the\u2026",
+   "a_src": "CNBC",
+   "b_src": "AFP News Agency",
+   "sim": 0.6845932382830145,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "The Far Right AfD\u2019s Win in Germany Rattles Europe",
+   "b_title": "Japan grapples with \u2018omni-flation\u2019 after decades of cheap living",
+   "a_src": "The New York Times",
+   "b_src": "Financial Times",
+   "sim": 0.6015518894482702,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "Ukraine, US and Europe weigh peace talks with Russia",
+   "b_title": "Rubio calls Zelenskyy \u2018ungrateful\u2019 as he downplays peace deal",
+   "a_src": "Al Jazeera",
+   "b_src": "Financial Times",
+   "sim": 0.6210827109141471,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "Delimitation to RJD feuds, Lalu legacy: Rohini Acharya ko gussa kyon aata hai",
+   "b_title": "\u2018Don\u2019t be Simran': Northern Railway warns against recreating Shah Rukh Khan, Kajol's DDLJ train scene",
+   "a_src": "The Indian Express",
+   "b_src": "Mint",
+   "sim": 0.6271009091445002,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "SpiceJet shares suspended on BSE after missed filings; market share drops to 1%",
+   "b_title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+   "a_src": "The Indian Express",
+   "b_src": "CNBC",
+   "sim": 0.6109174689349687,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "China, Spies and A.I.",
+   "b_title": "At least 7 states took down their unemployment insurance web portals amid artificial intelligence attacks over the last six days, a government official told\u2026",
+   "a_src": "The New York Times",
+   "b_src": "The Associated Press",
+   "sim": 0.6128082919591412,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "Nvidia Outlines New Risks to Its Business in Filing",
+   "b_title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+   "a_src": "The New York Times",
+   "b_src": "TechCrunch",
+   "sim": 0.6184371353032737,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "Nvidia prioritized growth over governance. Now it's paying the price",
+   "b_title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+   "a_src": "CNBC",
+   "b_src": "TechCrunch",
+   "sim": 0.6507065935028838,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "Dead people's claims, changed bank details: AI cyberattacks hit US portals in 17 states",
+   "b_title": "AI\u2019s Jevons paradox may be losing steam",
+   "a_src": "The Times of India",
+   "b_src": "TechCrunch",
+   "sim": 0.653333907127217,
+   "same": false,
+   "overlap": 0.25
+  },
+  {
+   "a_title": "Sooryavanshi makes global top 10, joins Messi, Haaland in Google's 2026 list",
+   "b_title": "Not going to openly go out and try and beat Vaibhav Sooryavanshi\u2019s record: Jake Fraser-McGurk",
+   "a_src": "The Times of India",
+   "b_src": "The Indian Express",
+   "sim": 0.6551054151074129,
+   "same": false,
+   "overlap": 0.4
+  },
+  {
+   "a_title": "An African lens for Mario Van Peebles",
+   "b_title": "#WATCH | Delhi: Union Minister Ram Mohan Naidu Kinjarapu says, \"Currently, 15% of the pilots in our Indian aviation workforce are women, which is significantly\u2026",
+   "a_src": "France 24",
+   "b_src": "ANI",
+   "sim": 0.6092582293681732,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "At least 7 states took down their unemployment insurance web portals amid artificial intelligence attacks over the last six days, a government official told\u2026",
+   "b_title": "A major milestone for our @GoogleQuantumAI team: announcing our first commercial on-premises quantum computing agreement, with @MIT. Bringing this complex\u2026",
+   "a_src": "The Associated Press",
+   "b_src": "Sundar Pichai",
+   "sim": 0.6533836976477267,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "From stealth technology to engines: How AMCA could boost Indian industry",
+   "b_title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+   "a_src": "The Times of India",
+   "b_src": "TechCrunch",
+   "sim": 0.6022256568429358,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "Gold Prices Fall Amid Inflation Concerns",
+   "b_title": "The recent stock market slide complicates the Fed\u2019s interest rate plan.",
+   "a_src": "The Wall Street Journal",
+   "b_src": "The New York Times",
+   "sim": 0.6885579824447681,
+   "same": false,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+   "b_title": "DoubleLine\u2019s Gundlach warns of \u2018classic signs of credit deterioration\u2019 as Fed points to more rate hikes ahead",
+   "a_src": "BBC News",
+   "b_src": "CNBC",
+   "sim": 0.6765213240747603,
+   "same": true,
+   "overlap": 0.2
+  },
+  {
+   "a_title": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others",
+   "b_title": "A major milestone for our @GoogleQuantumAI team: announcing our first commercial on-premises quantum computing agreement, with @MIT. Bringing this complex\u2026",
+   "a_src": "The Verge",
+   "b_src": "Sundar Pichai",
+   "sim": 0.6082646355155773,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "Farmer's crops buried during NH construction, Sikkim HC orders Rs 4.45 lakh compensation",
+   "b_title": "Nscale halts construction of $45bn Anthropic data centre",
+   "a_src": "The Times of India",
+   "b_src": "Financial Times",
+   "sim": 0.6160856397636901,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "Family opposes wife performing man\u2019s last rites, triggers mild commotion in Telangana\u2019s Jagtial",
+   "b_title": "Woman, her fianc\u00e9 slit sister\u2019s throat over iPhone 13 theft, burn body in Ghaziabad",
+   "a_src": "The Hindu",
+   "b_src": "The Times of India",
+   "sim": 0.6514404262779885,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
+   "b_title": "Nvidia just issued a slew of new warnings about problems with its business",
+   "a_src": "CNBC",
+   "b_src": "TechCrunch",
+   "sim": 0.7182711270562792,
+   "same": false,
+   "overlap": 0.3333333333333333
+  },
+  {
+   "a_title": "Credit cards, mortgages, savings: How the Fed rate hike could hit American households",
+   "b_title": "US Federal Reserve policymakers raised interest rates to combat spiking prices, despite intense pressure from President Donald Trump, who publicly berated the\u2026",
+   "a_src": "The Times of India",
+   "b_src": "AFP News Agency",
+   "sim": 0.7344262674206621,
+   "same": false,
+   "overlap": 0.3333333333333333
+  },
+  {
+   "a_title": "Rubio Says U.S. Agencies Have Differences Over Nvidia Scandal and Chip Exports",
+   "b_title": "India-US trade deal to be announced at G20? Marco Rubio says \u2018I think we are very close\u2019 but \u2018not sure\u2019",
+   "a_src": "The New York Times",
+   "b_src": "Mint",
+   "sim": 0.7129534996235187,
+   "same": false,
+   "overlap": 0.5
+  },
+  {
+   "a_title": "SC upholds M.P. HC order unseating Congress MLA, declares BJP rival elected",
+   "b_title": "Bhupender Yadav for UP, CR Patil for Punjab: BJP\u2019s election prep begins",
+   "a_src": "The Hindu",
+   "b_src": "The Indian Express",
+   "sim": 0.7036798684502141,
+   "same": false,
+   "overlap": 0.14285714285714285
+  },
+  {
+   "a_title": "Credit cards, mortgages, savings: How the Fed rate hike could hit American households",
+   "b_title": "Major U.S. Stock Indexes Fall; Fed\u2019s Warsh Defends Rate Increase",
+   "a_src": "The Times of India",
+   "b_src": "The Wall Street Journal",
+   "sim": 0.737361779121643,
+   "same": false,
+   "overlap": 0.5
+  },
+  {
+   "a_title": "Punjab MLA Laljit Singh Bhullar dies by suicide in jail, day after father was questioned",
+   "b_title": "#WATCH | Chandigarh: On the death of former Punjab Cabinet Minister and AAP MLA Laljit Singh Bhullar, Punjab Cabinet Minister Balbir Singh says, \"It is a huge\u2026",
+   "a_src": "The Indian Express",
+   "b_src": "ANI",
+   "sim": 0.7194404696418321,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "How Liverpool's comeback kings were dethroned",
+   "b_title": "Liverpool stunned as Porto fight back to win at Anfield",
+   "a_src": "BBC News",
+   "b_src": "BBC Sport",
+   "sim": 0.7218183942274312,
+   "same": false,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
+   "b_title": "Stock Market News Dec. 9, 2026: Warsh Defends Fed Inflation Record After Rate Hike",
+   "a_src": "CNBC",
+   "b_src": "The Wall Street Journal",
+   "sim": 0.7088555361618556,
+   "same": false,
+   "overlap": 0.5
+  },
+  {
+   "a_title": "This Successful Index Is Due for Another Run",
+   "b_title": "Reading the Fed\u2019s Projections Like a Pro.",
+   "a_src": "The Wall Street Journal",
+   "b_src": "The New York Times",
+   "sim": 0.7377179606969969,
+   "same": false,
+   "overlap": 0.2
+  },
+  {
+   "a_title": "Mayawati\u2019s solo bet: Fighting shrinking vote shares, new alliances, and the succession question",
+   "b_title": "Bhupender Yadav for UP, CR Patil for Punjab: BJP\u2019s election prep begins",
+   "a_src": "The Hindu",
+   "b_src": "The Indian Express",
+   "sim": 0.7047633216490996,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
+   "b_title": "What a Fed rate increase means for credit cards, mortgages and more.",
+   "a_src": "CNBC",
+   "b_src": "The New York Times",
+   "sim": 0.7215262885313687,
+   "same": false,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "No announcement on India trade deal during Modi\u2019s G20 visit: Rubio",
+   "b_title": "EU cabinet clears 'mother of all deals'; PM Modi to sign pact in Brussels on Dec 16",
+   "a_src": "The Hindu",
+   "b_src": "The Times of India",
+   "sim": 0.7097356838460547,
+   "same": false,
+   "overlap": 0.25
+  },
+  {
+   "a_title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
+   "b_title": "Fed Hikes Rates",
+   "a_src": "CNBC",
+   "b_src": "The Wall Street Journal",
+   "sim": 0.7064989173564942,
+   "same": false,
+   "overlap": 0.5
+  },
+  {
+   "a_title": "On Israeli right, political vitriol intensifies as loss of power looms",
+   "b_title": "Gadi Eisenkot government vote today: Can he replace Netanyahu without 61 Knesset votes?",
+   "a_src": "The Washington Post",
+   "b_src": "The Indian Express",
+   "sim": 0.7115399493622921,
+   "same": true,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
+   "b_title": "U.S. Stocks Flat After Fed Hikes Rates, Hints at More \u201827 Increases",
+   "a_src": "CNBC",
+   "b_src": "The Wall Street Journal",
+   "sim": 0.7184739222967277,
+   "same": false,
+   "overlap": 0.5
+  },
+  {
+   "a_title": "'King of Europe' - Mbappe stars under 'classic Mourinho'",
+   "b_title": "Real Madrid beat Arsenal in six-goal Champions League thriller",
+   "a_src": "BBC News",
+   "b_src": "BBC Sport",
+   "sim": 0.7256233106938204,
+   "same": true,
+   "overlap": 0.7142857142857143
+  },
+  {
+   "a_title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+   "b_title": "Stock Market News Dec. 9, 2026: Warsh Defends Fed Inflation Record After Rate Hike",
+   "a_src": "CNBC",
+   "b_src": "The Wall Street Journal",
+   "sim": 0.7059629313991214,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "Why Eisenkot\u2019s Future as an Israeli Leader Could Depend on Military Conscription Issue",
+   "b_title": "Israeli who lost parents on October 7 holds government accountable",
+   "a_src": "The New York Times",
+   "b_src": "Al Jazeera",
+   "sim": 0.70644940311075,
+   "same": false,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "Good morning, Asia. While you were sleeping, our most-read article was about the chip giant\u2019s latest disclosures that show Nvidia is now beset with threats\u2026",
+   "b_title": "A major milestone for our @GoogleQuantumAI team: announcing our first commercial on-premises quantum computing agreement, with @MIT. Bringing this complex\u2026",
+   "a_src": "Financial Times",
+   "b_src": "Sundar Pichai",
+   "sim": 0.7015270768685904,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
+   "b_title": "Nvidia prioritized growth over governance. Now it's paying the price",
+   "a_src": "The Wall Street Journal",
+   "b_src": "CNBC",
+   "sim": 0.7073656843844353,
+   "same": false,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+   "b_title": "Just how shady is Trump\u2019s Nvidia stock?",
+   "a_src": "The New York Times",
+   "b_src": "The Verge",
+   "sim": 0.7227309245948343,
+   "same": false,
+   "overlap": 0.1111111111111111
+  },
+  {
+   "a_title": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
+   "b_title": "Nvidia cuts Jensen Huang\u2019s salary to $1 as it cites US probes, export risks",
+   "a_src": "The Wall Street Journal",
+   "b_src": "The Indian Express",
+   "sim": 0.7040831966672965,
+   "same": false,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "#WATCH | Chandigarh: On the death of former Punjab Cabinet Minister and AAP MLA Laljit Singh Bhullar, Punjab Minister Harpal Singh Cheema says, \"I express my\u2026",
+   "b_title": "AAP MLA Was Jailed In A Suicide Case. 9 Months Later, He Took His Own Life",
+   "a_src": "ANI",
+   "b_src": "NDTV",
+   "sim": 0.7127599551344129,
+   "same": true,
+   "overlap": 0.18181818181818182
+  },
+  {
+   "a_title": "Did Trump save aide Natalie Harp\u2019s life? Her cancer story under scrutiny: Report",
+   "b_title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+   "a_src": "The Indian Express",
+   "b_src": "CNBC",
+   "sim": 0.715059126573254,
+   "same": false,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
+   "b_title": "LIVE: @DrTedros briefing the @UN Security Council on the ongoing #Ebola outbreak in the #DRC",
+   "a_src": "Al Jazeera",
+   "b_src": "World Health Organization",
+   "sim": 0.7165993958832029,
+   "same": true,
+   "overlap": 0.2
+  },
+  {
+   "a_title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
+   "b_title": "Jensen Huang was not too big to fail. Neither is the AI trade | opinion",
+   "a_src": "CNBC",
+   "b_src": "Financial Times",
+   "sim": 0.702694833278661,
+   "same": false,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "Best High-Yield Savings Accounts of December 2026: Up to 5.00%",
+   "b_title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
+   "a_src": "The Wall Street Journal",
+   "b_src": "CNBC",
+   "sim": 0.711477290510469,
+   "same": false,
+   "overlap": 0.5
+  },
+  {
+   "a_title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+   "b_title": "Unsealed texts show Alice Huang\u2019s alleged role in smuggling Nvidia chips to China",
+   "a_src": "CNBC",
+   "b_src": "Ars Technica",
+   "sim": 0.7363004838560546,
+   "same": false,
+   "overlap": 0.16666666666666666
+  },
+  {
+   "a_title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+   "b_title": "The Houthis Are Destabilizing the Middle East. Who Are They?",
+   "a_src": "The New York Times",
+   "b_src": "The Wall Street Journal",
+   "sim": 0.7032420700625919,
+   "same": false,
+   "overlap": 0.25
+  },
+  {
+   "a_title": "Fed 'can act with a lot more freedom than before the midterm elections' amid ongoing Trump pressure",
+   "b_title": "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
+   "a_src": "France 24",
+   "b_src": "CNBC",
+   "sim": 0.7120847620812598,
+   "same": false,
+   "overlap": 0.25
+  },
+  {
+   "a_title": "Shakedowns and Threats: A Revived Hamas Tries to Show Who\u2019s Boss",
+   "b_title": "Opinion | Will Gazans Reject Hamas?",
+   "a_src": "The New York Times",
+   "b_src": "The Wall Street Journal",
+   "sim": 0.7415767680362068,
+   "same": false,
+   "overlap": 0.4
+  },
+  {
+   "a_title": "More Australian Children Use TikTok, Instagram Despite Under-16 Social Media Ban",
+   "b_title": "Children under 16 in the U.K. will be banned from holding social media accounts from May 26, 2027, under new regulations announced by the government on\u2026",
+   "a_src": "NDTV",
+   "b_src": "The Associated Press",
+   "sim": 0.7501751035556592,
+   "same": false,
+   "overlap": 0.5
+  },
+  {
+   "a_title": "What a Fed rate increase means for credit cards, mortgages and more.",
+   "b_title": "The Federal Reserve raised interest rates for the second time this year and signalled further increases in 2027. That outcome was largely expected, but the\u2026",
+   "a_src": "The New York Times",
+   "b_src": "Financial Times",
+   "sim": 0.7791069018310136,
+   "same": false,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+   "b_title": "Just how shady is Trump\u2019s Nvidia stock?",
+   "a_src": "BBC News",
+   "b_src": "The Verge",
+   "sim": 0.744158477287474,
+   "same": false,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "Credit cards, mortgages, savings: How the Fed rate hike could hit American households",
+   "b_title": "Fed Is Widely Expected to Raise Interest Rates at December Meeting: What to Watch",
+   "a_src": "The Times of India",
+   "b_src": "The New York Times",
+   "sim": 0.7658499682843929,
+   "same": false,
+   "overlap": 0.16666666666666666
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang\u2019s pay to $1, warns of \u2018material\u2019 penalties risk",
+   "b_title": "Nvidia may face large fines and penalties as lawsuits and investigations into possible Chinese smuggling of its chips proceeds, including its own probe into\u2026",
+   "a_src": "Al Jazeera",
+   "b_src": "The Associated Press",
+   "sim": 0.764558460743031,
+   "same": false,
+   "overlap": 0.3333333333333333
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang\u2019s pay to $1, warns of \u2018material\u2019 penalties risk",
+   "b_title": "Unsealed texts show Alice Huang\u2019s alleged role in smuggling Nvidia chips to China",
+   "a_src": "Al Jazeera",
+   "b_src": "Ars Technica",
+   "sim": 0.7760368736109522,
+   "same": false,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+   "b_title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+   "a_src": "The New York Times",
+   "b_src": "NPR",
+   "sim": 0.7621844323747317,
+   "same": true,
+   "overlap": 0.2
+  },
+  {
+   "a_title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+   "b_title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+   "a_src": "BBC News",
+   "b_src": "NPR",
+   "sim": 0.7679814739183999,
+   "same": true,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+   "b_title": "Trump Wants Lower Interest Rates. Here\u2019s What\u2019s Driving Them Higher.",
+   "a_src": "BBC News",
+   "b_src": "The New York Times",
+   "sim": 0.7562906161048357,
+   "same": false,
+   "overlap": 0.2
+  },
+  {
+   "a_title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+   "b_title": "The Far Right AfD\u2019s Win in Germany Rattles Europe",
+   "a_src": "BBC News",
+   "b_src": "The New York Times",
+   "sim": 0.7504966556433903,
+   "same": false,
+   "overlap": 0.4
+  },
+  {
+   "a_title": "Cyberattack Takes Australia\u2019s Biggest Supermarket Offline",
+   "b_title": "Australian bank and supermarket hit in AI-fuelled cyber attacks",
+   "a_src": "The New York Times",
+   "b_src": "Sky News",
+   "sim": 0.7689377347192666,
+   "same": false,
+   "overlap": 0.16666666666666666
+  },
+  {
+   "a_title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+   "b_title": "Japan airport chaos: Software glitch hits 50 airports, disrupts travel for thousands of passengers",
+   "a_src": "BBC News",
+   "b_src": "The Indian Express",
+   "sim": 0.7788383284543077,
+   "same": true,
+   "overlap": 0.3333333333333333
+  },
+  {
+   "a_title": "Fed 'can act with a lot more freedom than before the midterm elections' amid ongoing Trump pressure",
+   "b_title": "The Federal Reserve raised interest rates for the second time this year and signalled further increases in 2027. That outcome was largely expected, but the\u2026",
+   "a_src": "France 24",
+   "b_src": "Financial Times",
+   "sim": 0.7584980890450536,
+   "same": true,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "Real Madrid humble Arsenal: How Arteta\u2019s champions came apart at the Emirates",
+   "b_title": "How 'ruthless' Real Madrid were able to beat Arsenal",
+   "a_src": "The Indian Express",
+   "b_src": "BBC Sport",
+   "sim": 0.7580911026705447,
+   "same": true,
+   "overlap": 0.6
+  },
+  {
+   "a_title": "Trump Wants Lower Interest Rates. Here\u2019s What\u2019s Driving Them Higher.",
+   "b_title": "US Federal Reserve policymakers raised interest rates to combat spiking prices, despite intense pressure from President Donald Trump, who publicly berated the\u2026",
+   "a_src": "The New York Times",
+   "b_src": "AFP News Agency",
+   "sim": 0.7655385769698482,
+   "same": false,
+   "overlap": 0.3333333333333333
+  },
+  {
+   "a_title": "Nvidia Outlines New Risks to Its Business in Filing",
+   "b_title": "Nvidia cuts Jensen Huang\u2019s pay to $1, warns of \u2018material\u2019 penalties risk",
+   "a_src": "The New York Times",
+   "b_src": "Al Jazeera",
+   "sim": 0.7642627566957069,
+   "same": false,
+   "overlap": 0.25
+  },
+  {
+   "a_title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock. But the drastic salary cut will barely make a ripple in Huang's mega-billion bank\u2026",
+   "b_title": "11 Days As Nvidia CEO, Colette Kress Earned More Than Most Earn In A Lifetime",
+   "a_src": "AFP News Agency",
+   "b_src": "NDTV",
+   "sim": 0.7479703794656078,
+   "same": false,
+   "overlap": 0.25
+  },
+  {
+   "a_title": "'Will deepen India's economic ties': PM Modi kicks off four-nation tour; what's on agenda",
+   "b_title": "From Canada to Europe, PM Modi\u2019s diplomatic push: What\u2019s at stake",
+   "a_src": "The Times of India",
+   "b_src": "The Indian Express",
+   "sim": 0.7766119178266941,
+   "same": false,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "Google expands Gemini agent across Workspace globally, with more model choice",
+   "b_title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+   "a_src": "The Indian Express",
+   "b_src": "TechCrunch",
+   "sim": 0.7555036028183877,
+   "same": false,
+   "overlap": 0.6666666666666666
+  },
+  {
+   "a_title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
+   "b_title": "AI\u2019s Jevons paradox may be losing steam",
+   "a_src": "CNBC",
+   "b_src": "TechCrunch",
+   "sim": 0.741706161702672,
+   "same": false,
+   "overlap": 0.25
+  },
+  {
+   "a_title": "Modi government using delimitation to weaken Opposition; 850-seat Lok Sabha will resemble Chinese legislature: Kharge",
+   "b_title": "After delimitation blow, Congress faces \u2018miffed\u2019 Samajwadi Party, UP seat stalemate",
+   "a_src": "The Hindu",
+   "b_src": "The Indian Express",
+   "sim": 0.7555337508383191,
+   "same": false,
+   "overlap": 0.25
+  },
+  {
+   "a_title": "Fed 'can act with a lot more freedom than before the midterm elections' amid ongoing Trump pressure",
+   "b_title": "Trump Wants Lower Interest Rates. Here\u2019s What\u2019s Driving Them Higher.",
+   "a_src": "France 24",
+   "b_src": "The New York Times",
+   "sim": 0.7451141020860734,
+   "same": false,
+   "overlap": 0.2857142857142857
+  },
+  {
+   "a_title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue \u2014 or doing Trump any favors",
+   "b_title": "US Federal Reserve policymakers raised interest rates to combat spiking prices, despite intense pressure from President Donald Trump, who publicly berated the\u2026",
+   "a_src": "CNBC",
+   "b_src": "AFP News Agency",
+   "sim": 0.7630374714091509,
+   "same": true,
+   "overlap": 0.8333333333333334
+  },
+  {
+   "a_title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+   "b_title": "Israel's Eisenkot seals coalition deal in major step towards ousting Netanyahu, his party says",
+   "a_src": "BBC News",
+   "b_src": "Sky News",
+   "sim": 0.7667462189805271,
+   "same": true,
+   "overlap": 0.6666666666666666
+  },
+  {
+   "a_title": "Nvidia prioritized growth over governance. Now it's paying the price",
+   "b_title": "Nvidia said Jensen Huang will be paid $1 a year and detailed numerous probes facing the company as it filed its delayed earnings report. \ud83d\udd17",
+   "a_src": "CNBC",
+   "b_src": "The Wall Street Journal",
+   "sim": 0.7463163155001566,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "Canada\u2019s Mark Carney to skip Indian PM Modi\u2019s rally in Toronto",
+   "b_title": "From Canada to Europe, PM Modi\u2019s diplomatic push: What\u2019s at stake",
+   "a_src": "Al Jazeera",
+   "b_src": "The Indian Express",
+   "sim": 0.7491702662649464,
+   "same": false,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "Laljit Bhullar, Punjab Ex-Minister Jailed Over Official's Suicide, Kills Self",
+   "b_title": "#WATCH | Chandigarh: On the death of former Punjab Cabinet Minister and AAP MLA Laljit Singh Bhullar, Punjab Cabinet Minister Balbir Singh says, \"It is a huge\u2026",
+   "a_src": "NDTV",
+   "b_src": "ANI",
+   "sim": 0.7488762586639415,
+   "same": true,
+   "overlap": 0.36363636363636365
+  },
+  {
+   "a_title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+   "b_title": "Fed 'can act with a lot more freedom than before the midterm elections' amid ongoing Trump pressure",
+   "a_src": "BBC News",
+   "b_src": "France 24",
+   "sim": 0.7763937186021466,
+   "same": true,
+   "overlap": 0.8
+  },
+  {
+   "a_title": "Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls",
+   "b_title": "Megaspeed denies a Chinese executive named in a US criminal probe into smuggled Nvidia chips was an employee or authorized to act on the company's behalf. US\u2026",
+   "a_src": "The Wall Street Journal",
+   "b_src": "AFP News Agency",
+   "sim": 0.7433328918615504,
+   "same": false,
+   "overlap": 0.2222222222222222
+  },
+  {
+   "a_title": "House passes bill that would ban lawmakers from buying stocks",
+   "b_title": "House advances bill to curb congressional stock trading, with few legislative days left",
+   "a_src": "NPR",
+   "b_src": "CNBC",
+   "sim": 0.8193456695904177,
+   "same": true,
+   "overlap": 0.3333333333333333
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang's salary by 99.9999%",
+   "b_title": "Just how shady is Trump\u2019s Nvidia stock?",
+   "a_src": "Sky News",
+   "b_src": "The Verge",
+   "sim": 0.7932289489234747,
+   "same": false,
+   "overlap": 0.5714285714285714
+  },
+  {
+   "a_title": "Fed Raises Rates as Officials Signal More Increases Ahead",
+   "b_title": "#BREAKING: US Fed raises interest rate by 25 basis points citing 'elevated' inflation",
+   "a_src": "The New York Times",
+   "b_src": "AFP News Agency",
+   "sim": 0.8016004086971681,
+   "same": true,
+   "overlap": 0.25
+  },
+  {
+   "a_title": "SpiceJet shares suspended on BSE after missed filings; market share drops to 1%",
+   "b_title": "BSE suspends trading in SpiceJet; action over non-compliance with disclosure norms @TanushkaDutta reports",
+   "a_src": "The Indian Express",
+   "b_src": "NDTV",
+   "sim": 0.8133428450423444,
+   "same": true,
+   "overlap": 0.6666666666666666
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+   "b_title": "Nvidia prioritized growth over governance. Now it's paying the price",
+   "a_src": "NPR",
+   "b_src": "CNBC",
+   "sim": 0.7815896697626009,
+   "same": false,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls",
+   "b_title": "Unsealed texts show Alice Huang\u2019s alleged role in smuggling Nvidia chips to China",
+   "a_src": "The Wall Street Journal",
+   "b_src": "Ars Technica",
+   "sim": 0.8013536940171063,
+   "same": false,
+   "overlap": 0.14285714285714285
+  },
+  {
+   "a_title": "Amid Digital Wariness, Kodak Bets on Bringing Back Microfilm",
+   "b_title": "Now microfilm\u2019s sales pitch is being a \u2018cyber attack-proof\u2019 way to store data.",
+   "a_src": "The New York Times",
+   "b_src": "The Verge",
+   "sim": 0.8132409302614826,
+   "same": true,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
+   "b_title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
+   "a_src": "The Wall Street Journal",
+   "b_src": "CNBC",
+   "sim": 0.7819421497480292,
+   "same": false,
+   "overlap": 0.5714285714285714
+  },
+  {
+   "a_title": "Just how shady is Trump\u2019s Nvidia stock?",
+   "b_title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock. But the drastic salary cut will barely make a ripple in Huang's mega-billion bank\u2026",
+   "a_src": "The Verge",
+   "b_src": "AFP News Agency",
+   "sim": 0.7886485801516495,
+   "same": false,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "Nvidia prioritized growth over governance. Now it's paying the price",
+   "b_title": "Just how shady is Trump\u2019s Nvidia stock?",
+   "a_src": "CNBC",
+   "b_src": "The Verge",
+   "sim": 0.7806516739599374,
+   "same": false,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "Houthis Strike Landmark Skyscraper in Saudi Arabia, Wounding 13",
+   "b_title": "BREAKING: 13 people are injured in a Houthi rebel attack on one of Saudi Arabia\u2019s best-known skyscrapers, officials say.",
+   "a_src": "The Wall Street Journal",
+   "b_src": "The Associated Press",
+   "sim": 0.8053296672513954,
+   "same": true,
+   "overlap": 0.6
+  },
+  {
+   "a_title": "Federal Reserve defies Trump with second rate hike",
+   "b_title": "Trump Wrote to Fed Officials Pushing for Lower Interest Rates Before December Meeting",
+   "a_src": "France 24",
+   "b_src": "The New York Times",
+   "sim": 0.8030027385947052,
+   "same": false,
+   "overlap": 0.5714285714285714
+  },
+  {
+   "a_title": "India\u2019s cyber systems are facing a reckoning driven by AI agents",
+   "b_title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
+   "a_src": "The Hindu",
+   "b_src": "CNBC",
+   "sim": 0.7887271986877324,
+   "same": false,
+   "overlap": 0.3333333333333333
+  },
+  {
+   "a_title": "Republicans are on divergent paths as they try to avoid another government shutdown",
+   "b_title": "Senate stumbles on funding proposal, as shutdown looms",
+   "a_src": "NPR",
+   "b_src": "CNBC",
+   "sim": 0.8051987329028635,
+   "same": true,
+   "overlap": 0.3333333333333333
+  },
+  {
+   "a_title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+   "b_title": "Nvidia may face large fines and penalties as lawsuits and investigations into possible Chinese smuggling of its chips proceeds, including its own probe into\u2026",
+   "a_src": "The New York Times",
+   "b_src": "The Associated Press",
+   "sim": 0.7982505442276199,
+   "same": false,
+   "overlap": 0.6666666666666666
+  },
+  {
+   "a_title": "What a Fed rate increase means for credit cards, mortgages and more.",
+   "b_title": "#BREAKING: US Fed raises interest rate by 25 basis points citing 'elevated' inflation",
+   "a_src": "The New York Times",
+   "b_src": "AFP News Agency",
+   "sim": 0.7930161973786118,
+   "same": false,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "Thirupparankundram dargah hearing LIVE: Supreme Court allows Uroos, but bars flag hoisting outside dargah premises",
+   "b_title": "Hoist Flag Inside Madurai Dargah, Not At Disputed Site: Top Court's Big Order",
+   "a_src": "The Hindu",
+   "b_src": "NDTV",
+   "sim": 0.7833995352149301,
+   "same": true,
+   "overlap": 0.3333333333333333
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang's salary by 99.9999%",
+   "b_title": "Nvidia prioritized growth over governance. Now it's paying the price",
+   "a_src": "Sky News",
+   "b_src": "CNBC",
+   "sim": 0.7912651699709587,
+   "same": false,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+   "b_title": "Just how shady is Trump\u2019s Nvidia stock?",
+   "a_src": "NPR",
+   "b_src": "The Verge",
+   "sim": 0.7960679080042203,
+   "same": false,
+   "overlap": 0.6
+  },
+  {
+   "a_title": "Iran war live: Trump says US is \u2018winning\u2019, cannot \u2018quit\u2019 war with Iran",
+   "b_title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
+   "a_src": "Al Jazeera",
+   "b_src": "CNBC",
+   "sim": 0.8182642351548884,
+   "same": true,
+   "overlap": 0.5
+  },
+  {
+   "a_title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue \u2014 or doing Trump any favors",
+   "b_title": "Stock Market News Dec. 9, 2026: Warsh Defends Fed Inflation Record After Rate Hike",
+   "a_src": "CNBC",
+   "b_src": "The Wall Street Journal",
+   "sim": 0.7995573996442544,
+   "same": true,
+   "overlap": 0.1
+  },
+  {
+   "a_title": "#WATCH | Chandigarh: On the death of former Punjab Cabinet Minister and AAP MLA Laljit Singh Bhullar, Punjab Minister Harpal Singh Cheema says, \"I express my\u2026",
+   "b_title": "Laljit Bhullar, Punjab Ex-Minister Jailed Over Official's Suicide, Kills Self",
+   "a_src": "ANI",
+   "b_src": "NDTV",
+   "sim": 0.797363329562347,
+   "same": true,
+   "overlap": 0.3333333333333333
+  },
+  {
+   "a_title": "Fed Hikes Rates",
+   "b_title": "The recent stock market slide complicates the Fed\u2019s interest rate plan.",
+   "a_src": "The Wall Street Journal",
+   "b_src": "The New York Times",
+   "sim": 0.7880654875881531,
+   "same": false,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "No announcement on India trade deal during Modi\u2019s G20 visit: Rubio",
+   "b_title": "India-US trade deal to be announced at G20? Marco Rubio says \u2018I think we are very close\u2019 but \u2018not sure\u2019",
+   "a_src": "The Hindu",
+   "b_src": "Mint",
+   "sim": 0.8190944733934198,
+   "same": true,
+   "overlap": 0.25
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+   "b_title": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
+   "a_src": "NPR",
+   "b_src": "The Wall Street Journal",
+   "sim": 0.7891262927798541,
+   "same": false,
+   "overlap": 0.6
+  },
+  {
+   "a_title": "Senate stumbles on funding proposal, as shutdown looms",
+   "b_title": "US government shutdown looms as Senate holds out for sweeping funding deal",
+   "a_src": "CNBC",
+   "b_src": "Financial Times",
+   "sim": 0.8055576251590266,
+   "same": true,
+   "overlap": 0.5
+  },
+  {
+   "a_title": "One-hand-on-car Bihar mall contest gets spoon-and-ball twist after 6 days in",
+   "b_title": "Ball On Spoon, Standing In 12-Inch Box: Bihar 'Touch The Car' Contest Gets Tougher",
+   "a_src": "The Indian Express",
+   "b_src": "NDTV",
+   "sim": 0.7917974355281336,
+   "same": true,
+   "overlap": 0.5
+  },
+  {
+   "a_title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
+   "b_title": "From Canada to Europe, PM Modi\u2019s diplomatic push: What\u2019s at stake",
+   "a_src": "Al Jazeera",
+   "b_src": "The Indian Express",
+   "sim": 0.7821686374136042,
+   "same": false,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "Real Madrid humble Arsenal: How Arteta\u2019s champions came apart at the Emirates",
+   "b_title": "Real Madrid beat Arsenal in six-goal Champions League thriller",
+   "a_src": "The Indian Express",
+   "b_src": "BBC Sport",
+   "sim": 0.7928181252751137,
+   "same": true,
+   "overlap": 0.8
+  },
+  {
+   "a_title": "UN at stalemate in race to replace Guterres",
+   "b_title": "UAE's Lana Nusseibeh Gains Ground In Race To Become 1st Woman UN Chief",
+   "a_src": "France 24",
+   "b_src": "NDTV",
+   "sim": 0.7845847991851346,
+   "same": true,
+   "overlap": 0.25
+  },
+  {
+   "a_title": "Water, sanitation and hygiene improvements saved 3.8 million lives since 2000: WHO report",
+   "b_title": "Did you know? Improved access to safe water, sanitation, and hygiene (WASH) saved 3.8 million lives between 2000 and 2023. Safe water saves lives. It prevents\u2026",
+   "a_src": "The Indian Express",
+   "b_src": "World Health Organization",
+   "sim": 0.8295969671732372,
+   "same": true,
+   "overlap": 0.5
+  },
+  {
+   "a_title": "In jail for abetment to suicide, ex-Punjab minister Bhullar kills self",
+   "b_title": "Laljit Bhullar, Punjab Ex-Minister Jailed Over Official's Suicide, Kills Self",
+   "a_src": "The Times of India",
+   "b_src": "NDTV",
+   "sim": 0.8452404552985021,
+   "same": true,
+   "overlap": 0.4
+  },
+  {
+   "a_title": "Modi government using delimitation to weaken Opposition; 850-seat Lok Sabha will resemble Chinese legislature: Kharge",
+   "b_title": "India news Live Updates, 10 December 2026: Kharge accuses Modi government of using delimitation to weaken opposition",
+   "a_src": "The Hindu",
+   "b_src": "The Indian Express",
+   "sim": 0.8508061144139792,
+   "same": true,
+   "overlap": 0.3333333333333333
+  },
+  {
+   "a_title": "Nvidia cuts Huang's salary to $1, gives CFO special pay for 11 days as interim CEO",
+   "b_title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock. But the drastic salary cut will barely make a ripple in Huang's mega-billion bank\u2026",
+   "a_src": "The Times of India",
+   "b_src": "AFP News Agency",
+   "sim": 0.8511822351329169,
+   "same": true,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "Fed Raises Rates as Officials Signal More Increases Ahead",
+   "b_title": "Fed 'can act with a lot more freedom than before the midterm elections' amid ongoing Trump pressure",
+   "a_src": "The New York Times",
+   "b_src": "France 24",
+   "sim": 0.8386284555231227,
+   "same": false,
+   "overlap": 0.7142857142857143
+  },
+  {
+   "a_title": "Israeli parliament to vote on installing new government led by Gadi Eisenkot",
+   "b_title": "Gadi Eisenkot government vote today: Can he replace Netanyahu without 61 Knesset votes?",
+   "a_src": "France 24",
+   "b_src": "The Indian Express",
+   "sim": 0.8281096364357923,
+   "same": true,
+   "overlap": 0.6
+  },
+  {
+   "a_title": "Christian Eriksen, who came back from on-field collapse in Euro 2020, retires",
+   "b_title": "Eriksen retires months after collapsing on pitch for second time",
+   "a_src": "The Indian Express",
+   "b_src": "BBC Sport",
+   "sim": 0.8502950921743284,
+   "same": true,
+   "overlap": 0.5
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+   "b_title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock. But the drastic salary cut will barely make a ripple in Huang's mega-billion bank\u2026",
+   "a_src": "NPR",
+   "b_src": "AFP News Agency",
+   "sim": 0.8480467834280007,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "Nvidia\u2019s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+   "b_title": "Just how shady is Trump\u2019s Nvidia stock?",
+   "a_src": "CNBC",
+   "b_src": "The Verge",
+   "sim": 0.829292404952576,
+   "same": false,
+   "overlap": 0.8
+  },
+  {
+   "a_title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+   "b_title": "Chinese Megaspeed Intermediary Charged By US Sold Underwear Before Nvidia Chips",
+   "a_src": "The New York Times",
+   "b_src": "NDTV",
+   "sim": 0.8254690946267815,
+   "same": true,
+   "overlap": 0.4444444444444444
+  },
+  {
+   "a_title": "Colombian president says his helicopter was targeted in fatal drone attack",
+   "b_title": "Colombia\u2019s president says drone missed him but killed a woman",
+   "a_src": "BBC News",
+   "b_src": "Al Jazeera",
+   "sim": 0.8236716530029468,
+   "same": true,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+   "b_title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock. But the drastic salary cut will barely make a ripple in Huang's mega-billion bank\u2026",
+   "a_src": "BBC News",
+   "b_src": "AFP News Agency",
+   "sim": 0.8283480201182625,
+   "same": true,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "US House Passes Ban On Sales Of Chinese Cars In America",
+   "b_title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+   "a_src": "NDTV",
+   "b_src": "CNBC",
+   "sim": 0.854254809466215,
+   "same": true,
+   "overlap": 0.4
+  },
+  {
+   "a_title": "BSE suspends trading in SpiceJet shares as cash-strapped airline grounds flights",
+   "b_title": "SpiceJet shares suspended on BSE after missed filings; market share drops to 1%",
+   "a_src": "The Times of India",
+   "b_src": "The Indian Express",
+   "sim": 0.8425398436046266,
+   "same": true,
+   "overlap": 0.6666666666666666
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+   "b_title": "Nvidia has reduced CEO Jensen Huang\u2019s salary to $1",
+   "a_src": "BBC News",
+   "b_src": "TechCrunch",
+   "sim": 0.8505784855500141,
+   "same": true,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "FBI Director Kash Patel Stops in Russia for a Mystery Visit",
+   "b_title": "US FBI Chief Kash Patel Took Secret Trip To Moscow, Met Russian Officials: Report",
+   "a_src": "The New York Times",
+   "b_src": "NDTV",
+   "sim": 0.8418882647093704,
+   "same": true,
+   "overlap": 0.25
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+   "b_title": "Nvidia cuts Huang's salary to $1, gives CFO special pay for 11 days as interim CEO",
+   "a_src": "BBC News",
+   "b_src": "The Times of India",
+   "sim": 0.8236080759088434,
+   "same": true,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "Ultra-Orthodox party joins Eisenkot\u2019s coalition a day before vote to oust Netanyahu",
+   "b_title": "Israel's Eisenkot seals coalition deal in major step towards ousting Netanyahu, his party says",
+   "a_src": "The Washington Post",
+   "b_src": "Sky News",
+   "sim": 0.8224531022277751,
+   "same": true,
+   "overlap": 0.625
+  },
+  {
+   "a_title": "House Passes Bill to Avert Government Shutdown, but a Deal Is Elusive",
+   "b_title": "Republicans are on divergent paths as they try to avoid another government shutdown",
+   "a_src": "The New York Times",
+   "b_src": "NPR",
+   "sim": 0.8428176198875572,
+   "same": false,
+   "overlap": 0.6666666666666666
+  },
+  {
+   "a_title": "The SpiceJet nosedive: Why the airline can't seem to catch a break",
+   "b_title": "SpiceJet Crisis: Airline Extends All Flight Cancellations Till December 17",
+   "a_src": "The Times of India",
+   "b_src": "NDTV",
+   "sim": 0.8303136634079359,
+   "same": false,
+   "overlap": 0.3333333333333333
+  },
+  {
+   "a_title": "Has Australia's under-16s social media ban worked, one year on?",
+   "b_title": "More Australian Children Use TikTok, Instagram Despite Under-16 Social Media Ban",
+   "a_src": "BBC News",
+   "b_src": "NDTV",
+   "sim": 0.8255615754243791,
+   "same": false,
+   "overlap": 0.14285714285714285
+  },
+  {
+   "a_title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
+   "b_title": "Now microfilm\u2019s sales pitch is being a \u2018cyber attack-proof\u2019 way to store data.",
+   "a_src": "Ars Technica",
+   "b_src": "The Verge",
+   "sim": 0.837916068161815,
+   "same": true,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "Two kumki elephants aid search for elusive Vandalur tiger; animal still within forest area, says Minister",
+   "b_title": "Man-eater tiger hunt: Kumki elephant deployed in search of animal attacks forest officer",
+   "a_src": "The Hindu",
+   "b_src": "The Times of India",
+   "sim": 0.8489525824161662,
+   "same": true,
+   "overlap": 0.0
+  },
+  {
+   "a_title": "India seeks $100-billion long-term investment commitment from Canada in trade talks",
+   "b_title": "India-Canada trade deal decoded: Why Delhi seeks $100 bn investment commitments in exchange for greater market access",
+   "a_src": "The Indian Express",
+   "b_src": "Mint",
+   "sim": 0.8535351578636682,
+   "same": true,
+   "overlap": 0.6666666666666666
+  },
+  {
+   "a_title": "Diana's 'revenge dress' sells for record $5.8 mn at New York auction",
+   "b_title": "The tight black \u201crevenge dress\u201d that Princess Diana wore on the day the world learned about her estranged husband\u2019s infidelity sold at auction Wednesday for\u2026",
+   "a_src": "France 24",
+   "b_src": "The Associated Press",
+   "sim": 0.8491311652636073,
+   "same": true,
+   "overlap": 0.6666666666666666
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang\u2019s pay to $1, warns of \u2018material\u2019 penalties risk",
+   "b_title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock. But the drastic salary cut will barely make a ripple in Huang's mega-billion bank\u2026",
+   "a_src": "Al Jazeera",
+   "b_src": "AFP News Agency",
+   "sim": 0.8391146584631582,
+   "same": true,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "Former Punjab Minister Laljit Bhullar dies; State declares half-day mourning",
+   "b_title": "AAP MLA Was Jailed In A Suicide Case. 9 Months Later, He Took His Own Life",
+   "a_src": "The Hindu",
+   "b_src": "NDTV",
+   "sim": 0.8300524455278376,
+   "same": true,
+   "overlap": 0.18181818181818182
+  },
+  {
+   "a_title": "Deputy NSA Pavan Kapoor to be India\u2019s next Foreign Secretary",
+   "b_title": "Who is Pavan Kapoor? Veteran diplomat with stints in Russia, Israel to replace Vikram Misri as India's foreign secretary",
+   "a_src": "The Indian Express",
+   "b_src": "Mint",
+   "sim": 0.8263946486006183,
+   "same": true,
+   "overlap": 0.42857142857142855
+  },
+  {
+   "a_title": "AAP MLA Was Jailed In A Suicide Case. 9 Months Later, He Took His Own Life",
+   "b_title": "Punjab MLA Laljit Singh Bhullar dies by suicide in jail, day after father was questioned",
+   "a_src": "NDTV",
+   "b_src": "The Indian Express",
+   "sim": 0.8381754580380776,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "Former Punjab Minister Laljit Bhullar dies; State declares half-day mourning",
+   "b_title": "Laljit Bhullar, Punjab Ex-Minister Jailed Over Official's Suicide, Kills Self",
+   "a_src": "The Hindu",
+   "b_src": "NDTV",
+   "sim": 0.8322936292744741,
+   "same": true,
+   "overlap": 0.2727272727272727
+  },
+  {
+   "a_title": "Why Jensen Huang\u2019s salary has been cut to $1: What Nvidia said in its filings",
+   "b_title": "Nvidia\u2019s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+   "a_src": "The Indian Express",
+   "b_src": "CNBC",
+   "sim": 0.8955977346164459,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "In jail for abetment to suicide, ex-Punjab minister Bhullar kills self",
+   "b_title": "AAP MLA Was Jailed In A Suicide Case. 9 Months Later, He Took His Own Life",
+   "a_src": "The Times of India",
+   "b_src": "NDTV",
+   "sim": 0.87524996700885,
+   "same": true,
+   "overlap": 0.4
+  },
+  {
+   "a_title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+   "b_title": "Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China",
+   "a_src": "The New York Times",
+   "b_src": "The Wall Street Journal",
+   "sim": 0.8891479107296749,
+   "same": true,
+   "overlap": 0.7777777777777778
+  },
+  {
+   "a_title": "Iran in public shutdown over flu outbreak and gas shortages",
+   "b_title": "Iran Shuts Down to Contend With Flu and Energy Crisis",
+   "a_src": "BBC News",
+   "b_src": "The New York Times",
+   "sim": 0.8792666386902499,
+   "same": true,
+   "overlap": 0.3333333333333333
+  },
+  {
+   "a_title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+   "b_title": "Diana's \"revenge dress\" sells for $5.8m at New York auction - follow reaction live",
+   "a_src": "BBC News",
+   "b_src": "BBC Breaking News",
+   "sim": 0.8858160980837967,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang\u2019s salary to $1 as it cites US probes, export risks",
+   "b_title": "Nvidia said Jensen Huang will be paid $1 a year and detailed numerous probes facing the company as it filed its delayed earnings report. \ud83d\udd17",
+   "a_src": "The Indian Express",
+   "b_src": "The Wall Street Journal",
+   "sim": 0.8794530892209237,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "Diana's 'revenge dress' sells for record $5.8 mn at New York auction",
+   "b_title": "Diana's \"revenge dress\" sells for $5.8m at New York auction - follow reaction live",
+   "a_src": "France 24",
+   "b_src": "BBC Breaking News",
+   "sim": 0.8674572648738473,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "\u2018It\u2019s horrible\u2019: Ex-Aston Villa goalie Martinez compares Birmingham to cemetery",
+   "b_title": "Ex-Villa keeper Martinez says Birmingham is 'ugly' and like a 'cemetery'",
+   "a_src": "The Indian Express",
+   "b_src": "BBC Sport",
+   "sim": 0.8786035469524556,
+   "same": true,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+   "b_title": "Nvidia cuts Jensen Huang's salary by 99.9999%",
+   "a_src": "BBC News",
+   "b_src": "Sky News",
+   "sim": 0.8640024824139497,
+   "same": true,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+   "b_title": "Nvidia cuts Jensen Huang\u2019s salary to $1 as it cites US probes, export risks",
+   "a_src": "NPR",
+   "b_src": "The Indian Express",
+   "sim": 0.8720946661948428,
+   "same": true,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "Fed 'can act with a lot more freedom than before the midterm elections' amid ongoing Trump pressure",
+   "b_title": "US Federal Reserve policymakers raised interest rates to combat spiking prices, despite intense pressure from President Donald Trump, who publicly berated the\u2026",
+   "a_src": "France 24",
+   "b_src": "AFP News Agency",
+   "sim": 0.8668662706416054,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "US FBI Chief Kash Patel Took Secret Trip To Moscow, Met Russian Officials: Report",
+   "b_title": "FBI Director Kash Patel made an unannounced trip to Moscow recently, US media reported, marking the first such visit since 2013. The reporting followed days of\u2026",
+   "a_src": "NDTV",
+   "b_src": "AFP News Agency",
+   "sim": 0.8683363827055307,
+   "same": true,
+   "overlap": 0.7142857142857143
+  },
+  {
+   "a_title": "Iran government shutdown over 'gas shortage and flu outbreak'",
+   "b_title": "'Economic asphyxiation': Iran shuts govt amid energy shortages",
+   "a_src": "Sky News",
+   "b_src": "France 24",
+   "sim": 0.8671140512364033,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+   "b_title": "Nvidia cuts Jensen Huang pay to $1, warns of potential probes and export penalties",
+   "a_src": "NPR",
+   "b_src": "France 24",
+   "sim": 0.8769516632903643,
+   "same": true,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "Champions League: Real Madrid deliver a statement victory against Arsenal",
+   "b_title": "Kylian Mbappe scores a stunner in Real Madrid\u2019s 4-2 win over Arsenal",
+   "a_src": "France 24",
+   "b_src": "The Indian Express",
+   "sim": 0.8778442667630642,
+   "same": true,
+   "overlap": 0.8
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang pay to $1, warns of potential probes and export penalties",
+   "b_title": "Nvidia cuts Jensen Huang\u2019s salary to $1 as it cites US probes, export risks",
+   "a_src": "France 24",
+   "b_src": "The Indian Express",
+   "sim": 0.8890159461195678,
+   "same": true,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China",
+   "b_title": "Megaspeed denies a Chinese executive named in a US criminal probe into smuggled Nvidia chips was an employee or authorized to act on the company's behalf. US\u2026",
+   "a_src": "The Wall Street Journal",
+   "b_src": "AFP News Agency",
+   "sim": 0.8784325936259302,
+   "same": false,
+   "overlap": 0.5555555555555556
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang pay to $1, warns of potential probes and export penalties",
+   "b_title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock. But the drastic salary cut will barely make a ripple in Huang's mega-billion bank\u2026",
+   "a_src": "France 24",
+   "b_src": "AFP News Agency",
+   "sim": 0.8952172336112202,
+   "same": true,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
+   "b_title": "Unsealed texts show Alice Huang\u2019s alleged role in smuggling Nvidia chips to China",
+   "a_src": "The Wall Street Journal",
+   "b_src": "Ars Technica",
+   "sim": 0.8910526585736674,
+   "same": false,
+   "overlap": 0.5714285714285714
+  },
+  {
+   "a_title": "Champions League: Real Madrid deliver a statement victory against Arsenal",
+   "b_title": "'Arsenal absolutely stunned!' Real Madrid score twice inside four minutes",
+   "a_src": "France 24",
+   "b_src": "BBC Sport",
+   "sim": 0.8909608244557139,
+   "same": true,
+   "overlap": 0.7777777777777778
+  },
+  {
+   "a_title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+   "b_title": "Megaspeed denies a Chinese executive named in a US criminal probe into smuggled Nvidia chips was an employee or authorized to act on the company's behalf. US\u2026",
+   "a_src": "The New York Times",
+   "b_src": "AFP News Agency",
+   "sim": 0.8882619275734575,
+   "same": false,
+   "overlap": 0.3333333333333333
+  },
+  {
+   "a_title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
+   "b_title": "What a Fed rate increase means for credit cards, mortgages and more.",
+   "a_src": "CNBC",
+   "b_src": "The New York Times",
+   "sim": 0.89640637306053,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "In jail for abetment to suicide, ex-Punjab minister Bhullar kills self",
+   "b_title": "Laljit Bhullar, Punjab Ex-Minister Jailed Over Official's Suicide, Kills Self",
+   "a_src": "The Times of India",
+   "b_src": "NDTV",
+   "sim": 0.8875481091353714,
+   "same": true,
+   "overlap": 0.3333333333333333
+  },
+  {
+   "a_title": "Nvidia has reduced CEO Jensen Huang\u2019s salary to $1",
+   "b_title": "Nvidia said Jensen Huang will be paid $1 a year and detailed numerous probes facing the company as it filed its delayed earnings report. \ud83d\udd17",
+   "a_src": "TechCrunch",
+   "b_src": "The Wall Street Journal",
+   "sim": 0.8610658057767806,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "Did Trump save aide Natalie Harp\u2019s life? Her cancer story under scrutiny: Report",
+   "b_title": "Who is Natalie Harp? Donald Trump aide faces questions over conflicting cancer claims",
+   "a_src": "The Indian Express",
+   "b_src": "Mint",
+   "sim": 0.8787834319233438,
+   "same": true,
+   "overlap": 0.6
+  },
+  {
+   "a_title": "Mitchell Starc scripts Test history, equals James Anderson's world record in Perth",
+   "b_title": "Mitchell Starc equals James Anderson\u2019s record with yet another first-over wicket",
+   "a_src": "The Times of India",
+   "b_src": "The Indian Express",
+   "sim": 0.8792696574833642,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+   "b_title": "Israel Government Knesset Voting Live Updates: Will Eisenkot be able to replace Netanyahu as PM after today\u2019s confidence voting?",
+   "a_src": "BBC News",
+   "b_src": "The Indian Express",
+   "sim": 0.8769036449001818,
+   "same": true,
+   "overlap": 0.6666666666666666
+  },
+  {
+   "a_title": "Iran in public shutdown over flu outbreak and gas shortages",
+   "b_title": "Iran government shutdown over 'gas shortage and flu outbreak'",
+   "a_src": "BBC News",
+   "b_src": "Sky News",
+   "sim": 0.8996632128050605,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "Former Punjab Minister Laljit Bhullar dies; State declares half-day mourning",
+   "b_title": "In jail for abetment to suicide, ex-Punjab minister Bhullar kills self",
+   "a_src": "The Hindu",
+   "b_src": "The Times of India",
+   "sim": 0.8803063488372038,
+   "same": true,
+   "overlap": 0.5
+  },
+  {
+   "a_title": "Former Punjab Minister Laljit Bhullar dies; State declares half-day mourning",
+   "b_title": "'Suicide video, family allegations, tender row': Case that put Bhullar in dock",
+   "a_src": "The Hindu",
+   "b_src": "The Times of India",
+   "sim": 0.8708649642822222,
+   "same": false,
+   "overlap": 0.45454545454545453
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang pay to $1, warns of potential probes and export penalties",
+   "b_title": "Why Jensen Huang\u2019s salary has been cut to $1: What Nvidia said in its filings",
+   "a_src": "France 24",
+   "b_src": "The Indian Express",
+   "sim": 0.914143010522745,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "Nvidia\u2019s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+   "b_title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock. But the drastic salary cut will barely make a ripple in Huang's mega-billion bank\u2026",
+   "a_src": "CNBC",
+   "b_src": "AFP News Agency",
+   "sim": 0.9165841390148528,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+   "b_title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+   "a_src": "BBC News",
+   "b_src": "NPR",
+   "sim": 0.9068401470637663,
+   "same": true,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
+   "b_title": "Diana's 'revenge dress' sells for record $5.8 mn at New York auction",
+   "a_src": "BBC News",
+   "b_src": "France 24",
+   "sim": 0.9121668840200717,
+   "same": true,
+   "overlap": 0.8
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+   "b_title": "Nvidia cuts Jensen Huang\u2019s pay to $1, warns of \u2018material\u2019 penalties risk",
+   "a_src": "BBC News",
+   "b_src": "Al Jazeera",
+   "sim": 0.9139564479511991,
+   "same": true,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
+   "b_title": "Israel's Eisenkot seals coalition deal in major step towards ousting Netanyahu, his party says",
+   "a_src": "The New York Times",
+   "b_src": "Sky News",
+   "sim": 0.9168372998130112,
+   "same": true,
+   "overlap": 0.3333333333333333
+  },
+  {
+   "a_title": "UK prosecutors charge Andrew Tate with four new counts of sexual activity with a minor",
+   "b_title": "Andrew Tate charged with four offences of sexual activity with 15-year-old girl, UK prosecutors say",
+   "a_src": "France 24",
+   "b_src": "BBC Breaking News",
+   "sim": 0.9096424579622688,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "Nvidia\u2019s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+   "b_title": "Nvidia has reduced CEO Jensen Huang\u2019s salary to $1",
+   "a_src": "CNBC",
+   "b_src": "TechCrunch",
+   "sim": 0.9370523520204271,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang's salary by 99.9999%",
+   "b_title": "Nvidia cuts Huang's salary to $1, gives CFO special pay for 11 days as interim CEO",
+   "a_src": "Sky News",
+   "b_src": "The Times of India",
+   "sim": 0.9198781465904662,
+   "same": true,
+   "overlap": 0.5714285714285714
+  },
+  {
+   "a_title": "Nvidia cuts Huang's salary to $1, gives CFO special pay for 11 days as interim CEO",
+   "b_title": "Nvidia has reduced CEO Jensen Huang\u2019s salary to $1",
+   "a_src": "The Times of India",
+   "b_src": "TechCrunch",
+   "sim": 0.9301694367699598,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+   "b_title": "Israeli parliament to vote on installing new government led by Gadi Eisenkot",
+   "a_src": "BBC News",
+   "b_src": "France 24",
+   "sim": 0.9096665434343251,
+   "same": true,
+   "overlap": 0.8333333333333334
+  },
+  {
+   "a_title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+   "b_title": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
+   "a_src": "The New York Times",
+   "b_src": "The Wall Street Journal",
+   "sim": 0.913321723141934,
+   "same": true,
+   "overlap": 0.8888888888888888
+  },
+  {
+   "a_title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+   "b_title": "More Australian Children Use TikTok, Instagram Despite Under-16 Social Media Ban",
+   "a_src": "BBC News",
+   "b_src": "NDTV",
+   "sim": 0.9189077309577343,
+   "same": true,
+   "overlap": 0.6666666666666666
+  },
+  {
+   "a_title": "Why Jensen Huang\u2019s salary has been cut to $1: What Nvidia said in its filings",
+   "b_title": "Nvidia has reduced CEO Jensen Huang\u2019s salary to $1",
+   "a_src": "The Indian Express",
+   "b_src": "TechCrunch",
+   "sim": 0.9099244859387055,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang's salary by 99.9999%",
+   "b_title": "Why Jensen Huang\u2019s salary has been cut to $1: What Nvidia said in its filings",
+   "a_src": "Sky News",
+   "b_src": "The Indian Express",
+   "sim": 0.9148226177270086,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "Sundar Pichai calls it 'major milestone' as Google brings quantum computer to MIT",
+   "b_title": "Google To Install Its First Quantum Computer At MIT, \"Major Milestone\" Says Sundar Pichai",
+   "a_src": "The Times of India",
+   "b_src": "NDTV",
+   "sim": 0.9073467955419603,
+   "same": true,
+   "overlap": 0.7142857142857143
+  },
+  {
+   "a_title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+   "b_title": "Diana's 'revenge dress' sells for record $5.8 mn at New York auction",
+   "a_src": "BBC News",
+   "b_src": "France 24",
+   "sim": 0.9379833451540607,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang's salary by 99.9999%",
+   "b_title": "Nvidia has reduced CEO Jensen Huang\u2019s salary to $1",
+   "a_src": "Sky News",
+   "b_src": "TechCrunch",
+   "sim": 0.9642936214821664,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+   "b_title": "BREAKING: 13 people are injured in a Houthi rebel attack on one of Saudi Arabia\u2019s best-known skyscrapers, officials say.",
+   "a_src": "BBC News",
+   "b_src": "The Associated Press",
+   "sim": 0.9099768620632923,
+   "same": true,
+   "overlap": 0.6
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang's salary by 99.9999%",
+   "b_title": "Nvidia\u2019s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+   "a_src": "Sky News",
+   "b_src": "CNBC",
+   "sim": 0.9432682158279293,
+   "same": true,
+   "overlap": 0.8
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang's salary by 99.9999%",
+   "b_title": "Nvidia cuts Jensen Huang pay to $1, warns of potential probes and export penalties",
+   "a_src": "Sky News",
+   "b_src": "France 24",
+   "sim": 0.9761980218533256,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "IRCTC rolls back mandatory Vande Bharat meal charges: All you need to know",
+   "b_title": "Vande Bharat compulsory food charges: IRCTC takes U-turn, says passengers can opt out of meals \u2014 Here\u2019s what happened",
+   "a_src": "The Hindu",
+   "b_src": "Mint",
+   "sim": 0.9114098337674004,
+   "same": true,
+   "overlap": 0.8
+  },
+  {
+   "a_title": "Colombia\u2019s President Says He Was Targeted in a Drone Attack",
+   "b_title": "Colombian President Abelardo de la Espriella said that his helicopter was targeted in a drone attack near the border with Ecuador, killing one person and\u2026",
+   "a_src": "The New York Times",
+   "b_src": "AFP News Agency",
+   "sim": 0.9060094580628038,
+   "same": true,
+   "overlap": 0.6
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang\u2019s pay to $1, warns of \u2018material\u2019 penalties risk",
+   "b_title": "Why Jensen Huang\u2019s salary has been cut to $1: What Nvidia said in its filings",
+   "a_src": "Al Jazeera",
+   "b_src": "The Indian Express",
+   "sim": 0.9083557829381271,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+   "b_title": "Saudi Arabia\u2019s Kingdom Tower hit in Houthi attack; 13 injured in Riyadh",
+   "a_src": "The New York Times",
+   "b_src": "The Indian Express",
+   "sim": 0.9221836328508107,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+   "b_title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+   "a_src": "BBC News",
+   "b_src": "The New York Times",
+   "sim": 0.9187672942959346,
+   "same": true,
+   "overlap": 0.875
+  },
+  {
+   "a_title": "Colombian president says his helicopter was targeted in fatal drone attack",
+   "b_title": "Colombia\u2019s President Says He Was Targeted in a Drone Attack",
+   "a_src": "BBC News",
+   "b_src": "The New York Times",
+   "sim": 0.9416419687422322,
+   "same": true,
+   "overlap": 0.75
+  },
+  {
+   "a_title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+   "b_title": "Saudi Arabia\u2019s Kingdom Tower hit in Houthi attack; 13 injured in Riyadh",
+   "a_src": "BBC News",
+   "b_src": "The Indian Express",
+   "sim": 0.9126187667110089,
+   "same": true,
+   "overlap": 0.8571428571428571
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang pay to $1, warns of potential probes and export penalties",
+   "b_title": "Nvidia\u2019s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+   "a_src": "France 24",
+   "b_src": "CNBC",
+   "sim": 0.9345564608181447,
+   "same": true,
+   "overlap": 1.0
+  },
+  {
+   "a_title": "Nvidia cuts Jensen Huang pay to $1, warns of potential probes and export penalties",
+   "b_title": "Nvidia cuts Huang's salary to $1, gives CFO special pay for 11 days as interim CEO",
+   "a_src": "France 24",
+   "b_src": "The Times of India",
+   "sim": 0.9278376993457819,
+   "same": true,
+   "overlap": 1.0
+  }
+ ]
+}
