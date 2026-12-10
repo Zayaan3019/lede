@@ -15,3 +15,4 @@ infra/**/.terraform/
 infra/**/*.tfstate*
 infra/**/tfplan
 .ssm-params.*
+deploy/.secrets.env

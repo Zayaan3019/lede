@@ -129,13 +129,15 @@ def story(story_id: int) -> dict:
 @app.get("/api/search")
 def search(q: str = Query(..., min_length=2, max_length=120), limit: int = Query(25, le=50)) -> dict:
     rows = db.fetch_all(f"""
-        SELECT {CARD_COLS},
-               ts_rank(s.tsv, websearch_to_tsquery('english', %(q)s)) + similarity(s.headline, %(q)s) AS rel
-        FROM stories s
-        WHERE s.status='active' AND s.seeded AND s.last_item_at > now() - interval '14 days'
-          AND (s.tsv @@ websearch_to_tsquery('english', %(q)s) OR s.headline %% %(q)s)
-        ORDER BY rel * (1 + 0.15 * least(s.n_sources, 6)) DESC, s.last_item_at DESC
-        LIMIT %(limit)s""", {"q": q, "limit": limit})
+        WITH hits AS (
+          SELECT s.id, (ts_rank(s.tsv, websearch_to_tsquery('english', %(q)s)) + similarity(s.headline, %(q)s))
+                       * (1 + 0.15 * least(s.n_sources, 6)) AS rel
+          FROM stories s
+          WHERE s.status='active' AND s.seeded AND s.last_item_at > now() - interval '14 days'
+            AND (s.tsv @@ websearch_to_tsquery('english', %(q)s) OR s.headline %% %(q)s)
+          ORDER BY rel DESC, s.last_item_at DESC LIMIT %(limit)s)
+        SELECT {CARD_COLS}, hits.rel FROM hits JOIN stories s ON s.id = hits.id
+        ORDER BY hits.rel DESC, s.last_item_at DESC""", {"q": q, "limit": limit})
     return {"q": q, "stories": rows}
 
 
