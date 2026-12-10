@@ -73,7 +73,12 @@ export type StoryDetail = {
 };
 
 export type Status = {
-  last_run: { started_at: string; finished_at: string; status: string; stats: any } | null;
+  last_run: {
+    started_at: string;
+    finished_at: string;
+    status: string;
+    stats: { ingest?: { new_items: number }; cluster?: { new_stories: number; processed: number } };
+  } | null;
   cycle_seconds: number;
   counts: { stories: number; reports: number; multi: number };
   sources: { feeds: number; x_accounts: number; healthy: number };

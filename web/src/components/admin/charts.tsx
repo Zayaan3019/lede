@@ -1,4 +1,6 @@
 "use client";
+/* eslint-disable @typescript-eslint/no-explicit-any -- admin payloads are
+   loosely-typed aggregate JSON straight from SQL; typing each shape adds no safety. */
 
 import { useEffect, useRef, useState } from "react";
 

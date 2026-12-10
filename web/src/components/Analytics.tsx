@@ -69,7 +69,6 @@ export function Analytics() {
       clearInterval(beat);
       clearInterval(flusher);
     };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   function leave() {
@@ -145,7 +144,6 @@ export function Analytics() {
       io?.disconnect();
       mo?.disconnect();
     };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [path]);
 
   return null;

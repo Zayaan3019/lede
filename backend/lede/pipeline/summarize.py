@@ -216,13 +216,19 @@ def summarize_due(budget: int | None = None) -> dict:
                   OR (n_sources > summarized_n_sources AND summarized_at < now() - interval '15 minutes'))
            ORDER BY (summary_status='pending') DESC, score DESC, n_sources DESC
            LIMIT 400""")
+    # LLM briefs go where readers look: any story with 2+ outlets, plus the top
+    # 40 by rank. A single-outlet story further down already has its
+    # publisher's own standfirst, so it stays extractive until it grows.
+    front = {r["id"] for r in db.fetch_all(
+        """SELECT id FROM stories WHERE status='active' AND seeded
+             AND last_item_at > now() - interval '48 hours' ORDER BY score DESC LIMIT 40""")}
     out = {"llm": 0, "extractive": 0, "kept": 0, "empty": 0, "due": len(due)}
     used = 0
     for st in due:
-        use_llm = used < budget
-        # Single-outlet stories are cheap to leave extractive until they gain a second report.
-        if st["n_sources"] <= 1 and st["summary_status"] == "extractive" and st["score"] < 1.0:
+        worth_llm = st["n_sources"] >= 2 or st["id"] in front
+        if st["summary_status"] == "extractive" and not worth_llm:
             continue
+        use_llm = used < budget and worth_llm
         result = summarize_story(st, use_llm)
         out[result] += 1
         if use_llm and result in ("llm", "extractive"):

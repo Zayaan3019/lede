@@ -340,11 +340,16 @@ def pipeline() -> dict:
                count(*) FILTER (WHERE cluster_method='title') AS by_title,
                count(*) FILTER (WHERE cluster_method='link') AS by_link,
                count(*) FILTER (WHERE cluster_method='seed') AS seeds,
+               -- Freshness counts only items published after the first cycle: the
+               -- initial backfill of up to 36 hours would otherwise dominate.
                percentile_cont(0.5) WITHIN GROUP (ORDER BY extract(epoch FROM fetched_at - published_at))
-                   FILTER (WHERE kind='article' AND fetched_at > published_at) AS median_ingest_lag_s,
+                   FILTER (WHERE kind='article' AND fetched_at >= published_at AND published_at > f.first_run)
+                   AS median_ingest_lag_s,
                percentile_cont(0.5) WITHIN GROUP (ORDER BY extract(epoch FROM fetched_at - published_at))
-                   FILTER (WHERE kind='x' AND fetched_at > published_at) AS median_x_lag_s
-        FROM items WHERE fetched_at > now() - interval '24 hours' AND story_id IS NOT NULL""")
+                   FILTER (WHERE kind='x' AND fetched_at >= published_at AND published_at > f.first_run)
+                   AS median_x_lag_s
+        FROM items, (SELECT coalesce(min(started_at), now()) AS first_run FROM ingest_runs) f
+        WHERE fetched_at > now() - interval '24 hours' AND story_id IS NOT NULL""")
     stories = db.fetch_one("""
         SELECT count(*) FILTER (WHERE status='active' AND seeded AND last_item_at > now() - interval '24 hours') AS live,
                count(*) FILTER (WHERE status='active' AND seeded AND n_sources >= 2

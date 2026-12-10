@@ -18,7 +18,7 @@ const VISITOR_KEY = "lede-vid";
 const SESSION_KEY = "lede-sid";
 const SESSION_IDLE_MS = 30 * 60 * 1000;
 
-let queue: QueuedEvent[] = [];
+const queue: QueuedEvent[] = [];
 let visitorId = "";
 let isNew = false;
 let context: Record<string, string> | null = null;
@@ -76,6 +76,7 @@ export function currentStoryId(): number | null {
 export function track(type: string, ev: EventIn = {}): void {
   if (typeof window === "undefined") return;
   if (navigator.webdriver) return; // automated browsers are not readers
+  if (location.pathname.startsWith("/admin")) return; // operators are not readers
   queue.push({ type, path: location.pathname, story_id: ev.story_id ?? currentStoryId(), ...ev });
   if (queue.length >= 40) flush();
 }
