@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.log
+.env
+.env.*
+!.env.example
+web/node_modules/
+web/.next/
+web/.env*.local
+web/next-env.d.ts
+infra/**/.terraform/
+infra/**/*.tfstate*
+infra/**/tfplan
+.ssm-params.*
