@@ -45,6 +45,7 @@ class ClusterStats:
     adjudicated: int = 0
     adjudicated_same: int = 0
     merges: int = 0
+    waiting: int = 0
     touched: set = field(default_factory=set)
 
 
@@ -176,7 +177,8 @@ def cluster_pending(limit: int = 2000) -> ClusterStats:
     with db.conn() as c:
         items = c.execute(
             """SELECT i.id, i.kind, i.url, i.title, i.body, i.image_url, i.linked_url, i.title_hash,
-                      i.published_at, s.name AS source_name, s.section, s.seeds_stories
+                      i.published_at, i.fetched_at > now() - interval '15 minutes' AS can_wait,
+                      s.name AS source_name, s.section, s.seeds_stories
                FROM items i JOIN sources s ON s.id = i.source_id
                WHERE i.story_id IS NULL
                ORDER BY i.published_at ASC LIMIT %s""", (limit,)).fetchall()
@@ -247,6 +249,11 @@ def cluster_pending(limit: int = 2000) -> ClusterStats:
         stats.adjudicated = len(verdicts)
         for k, (it, v, terms, best) in enumerate(deferred):
             seeding = bool(it["seeds_stories"])
+            if k not in verdicts and it["can_wait"]:
+                # LLM unavailable or over budget: leave the item pending so the next
+                # cycle can ask again, rather than splitting it off on a guess.
+                stats.waiting += 1
+                continue
             with c.transaction():
                 if verdicts.get(k):
                     _attach(c, it, v, terms, best["id"], best["sim"], "llm", seeding)

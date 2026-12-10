@@ -58,7 +58,7 @@ def run_cycle(cycle_index: int, trigger: str = "schedule") -> dict:
         timed("rank", rank.rescore)
         stats["cluster"] = {"processed": cs.processed, "new_stories": cs.new_stories,
                             "by_method": cs.by_method, "adjudicated": cs.adjudicated,
-                            "adjudicated_same": cs.adjudicated_same, "merges": cs.merges,
+                            "adjudicated_same": cs.adjudicated_same, "merges": cs.merges, "waiting": cs.waiting,
                             "touched": len(cs.touched)}
         stats["summaries"] = timed("summarize", summarize.summarize_due)
         timed("rank2", rank.rescore)

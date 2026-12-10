@@ -167,10 +167,12 @@ async def _try(client: httpx.AsyncClient, strategy: str, source: Source, now: da
         if strategy == "fxtwitter":
             url = f"https://api.fxtwitter.com/2/profile/{source.handle}/statuses"
             r = await client.get(url, timeout=20, headers={"User-Agent": _BROWSER_UA})
-            if r.status_code == 404 or r.status_code >= 500:
+            for delay in (1.5, 4.0):
+                if r.status_code != 404 and r.status_code < 500:
+                    break
                 # FxTwitter intermittently 404s a valid profile when its upstream
-                # call fails; one retry recovers most of those.
-                await asyncio.sleep(1.5)
+                # call fails; short retries recover most of those.
+                await asyncio.sleep(delay)
                 r = await client.get(url, timeout=20, headers={"User-Agent": _BROWSER_UA})
             if r.status_code == 429:
                 _route_rest_until[strategy] = time.monotonic() + ROUTE_REST_SECONDS

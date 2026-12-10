@@ -33,7 +33,8 @@ class Settings:
     # a key is present, then an extractive fallback that never fails.
     gemini_api_key: str = field(default_factory=lambda: _env("GEMINI_API_KEY"))
     gemini_models: tuple[str, ...] = field(default_factory=lambda: tuple(
-        m for m in _env("GEMINI_MODELS", "gemini-flash-lite-latest,gemini-flash-latest,gemini-2.5-flash-lite").split(",") if m))
+        m for m in _env("GEMINI_MODELS",
+        "gemini-flash-lite-latest,gemini-3.5-flash-lite,gemini-2.5-flash-lite,gemini-2.5-flash,gemini-flash-latest").split(",") if m))
     groq_api_key: str = field(default_factory=lambda: _env("GROQ_API_KEY"))
     groq_model: str = field(default_factory=lambda: _env("GROQ_MODEL", "llama-3.3-70b-versatile"))
     llm_rpm: int = field(default_factory=lambda: _int("LLM_RPM", 12))

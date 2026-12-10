@@ -144,21 +144,26 @@ def complete_json(system: str, prompt: str, purpose: str, schema: dict | None = 
     for provider, model in chain:
         if _benched.get(model, 0) > time.monotonic():
             continue
-        _limiter.wait()
-        t0 = time.perf_counter()
-        try:
-            data, tin, tout = (_gemini(model, system, prompt, schema) if provider == "gemini"
-                              else _groq(system, prompt))
-            _record(purpose, provider, model, True, int((time.perf_counter() - t0) * 1000), tin, tout, None)
-            return LLMResult(data, provider, model)
-        except Exception as exc:
-            latency = int((time.perf_counter() - t0) * 1000)
-            msg = f"{type(exc).__name__}: {exc}"
-            _record(purpose, provider, model, False, latency, None, None, msg)
-            errors.append(f"{model}: {msg[:120]}")
-            status = getattr(getattr(exc, "response", None), "status_code", None)
-            if status == 429:
-                _benched[model] = time.monotonic() + 120  # quota: rest this model for 2 minutes
-            elif status and status >= 500:
-                _benched[model] = time.monotonic() + 30
+        for attempt in (1, 2):
+            _limiter.wait()
+            t0 = time.perf_counter()
+            try:
+                data, tin, tout = (_gemini(model, system, prompt, schema) if provider == "gemini"
+                                  else _groq(system, prompt))
+                _record(purpose, provider, model, True, int((time.perf_counter() - t0) * 1000), tin, tout, None)
+                return LLMResult(data, provider, model)
+            except Exception as exc:
+                latency = int((time.perf_counter() - t0) * 1000)
+                msg = f"{type(exc).__name__}: {exc}"
+                _record(purpose, provider, model, False, latency, None, None, msg)
+                errors.append(f"{model}: {msg[:120]}")
+                status = getattr(getattr(exc, "response", None), "status_code", None)
+                if status == 503 and attempt == 1:
+                    time.sleep(2)  # "high demand" spikes are short; one retry often lands
+                    continue
+                if status == 429:
+                    _benched[model] = time.monotonic() + 120  # quota: rest this model for 2 minutes
+                elif status and status >= 500:
+                    _benched[model] = time.monotonic() + 20
+                break
     raise LLMUnavailable("; ".join(errors) or "all models benched")
