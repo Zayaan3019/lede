@@ -1,14 +1,18 @@
 """X (Twitter) ingestion without the paid API.
 
-Two independent public routes, tried in an adaptive order per account:
+Two independent public routes, tried in an adaptive order per account
+(the route that last worked for the account goes first):
 
-* ``fxtwitter``: the open FxTwitter API's profile timeline
-  (``api.fxtwitter.com/2/profile/<handle>/statuses``), which returns the latest
-  posts in order, with engagement counts and t.co links already expanded.
 * ``syndication``: the JSON that X itself embeds in its timeline widget
   (``syndication.twitter.com/srv/timeline-profile/screen-name/<handle>``),
-  parsed out of the page's ``__NEXT_DATA__`` block. For some accounts it serves
-  "top" posts rather than the latest, so its results are age-filtered.
+  parsed out of the page's ``__NEXT_DATA__`` block. Reliable when requests are
+  paced (measured from the production host: 8/8 at 3 s spacing; bursts get
+  HTTP 429). For some accounts it serves "top" posts rather than the latest,
+  so results are age-filtered and an empty fresh set triggers the fallback.
+* ``fxtwitter``: the open FxTwitter API's profile timeline
+  (``api.fxtwitter.com/2/profile/<handle>/statuses``): latest posts in order
+  with engagement counts and expanded links, but it intermittently 404s valid
+  accounts, so it is retried with short back-off.
 
 If the preferred route fails, or succeeds but yields nothing fresh, the other
 is tried. Every attempt is written to ``source_fetches`` so the admin
@@ -29,7 +33,7 @@ from ..sources import Source
 from ..textutil import canonical_url, strip_urls
 from .models import FetchResult, RawItem
 
-STRATEGIES = ("fxtwitter", "syndication")
+STRATEGIES = ("syndication", "fxtwitter")
 _NEXT_DATA = re.compile(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', re.S)
 _BROWSER_UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
                "Chrome/131.0 Safari/537.36")
@@ -150,7 +154,7 @@ def parse_syndication(source: Source, html: str, now: datetime, max_age_hours: i
 # Route-level circuit breaker: after a 429 a route rests for a few minutes
 # instead of being hammered by the rest of the cycle's accounts.
 _route_rest_until: dict[str, float] = {}
-ROUTE_REST_SECONDS = 240
+ROUTE_REST_SECONDS = 90
 
 
 def route_resting(strategy: str) -> bool:

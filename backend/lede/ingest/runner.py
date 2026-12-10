@@ -100,15 +100,16 @@ async def ingest(run_id: int, cycle_index: int) -> dict:
                                now, settings.max_item_age_hours) for s in RSS_SOURCES]
         rss_results = await asyncio.gather(*rss_tasks)
 
-        # X: a few at a time with a short gap, so neither route sees a burst.
+        # X: one account at a time with a 2.5 s gap. Bursts are what trigger
+        # HTTP 429 on the syndication route; paced, it answers reliably.
         x_results: list[list[FetchResult]] = []
-        sem = asyncio.Semaphore(2)
+        sem = asyncio.Semaphore(1)
 
         async def one_x(s: Source):
             async with sem:
                 res = await fetch_x(client, s, state.get(s.id, {}).get("last_strategy"), now,
                                     settings.max_item_age_hours)
-                await asyncio.sleep(1.0)
+                await asyncio.sleep(2.5)
                 return res
         x_results = await asyncio.gather(*(one_x(s) for s in x_sources))
         await _resolve_short_links(client, [it for att in x_results for it in att[-1].items])

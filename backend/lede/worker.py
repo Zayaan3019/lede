@@ -98,6 +98,10 @@ def main() -> None:
         log.warning("another worker holds the lock; waiting")
         time.sleep(30)
 
+    # A cycle cut short by a restart or deploy would otherwise show as running forever.
+    db.execute("UPDATE ingest_runs SET status='failed', finished_at=now(), "
+               "error='interrupted: worker restarted' WHERE status='running'")
+
     # Warm the embedding model before the first cycle so its load time is not
     # charged to the first cycle's latency.
     from .pipeline import embed
