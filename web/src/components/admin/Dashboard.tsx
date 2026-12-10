@@ -376,8 +376,8 @@ function Pipeline() {
             { label: "X post → linked article", value: Number(d.by_link) },
           ] : []} valueLabel="items" />
         </Card>
-        <Card title="Outlets per story" hint="Live stories by number of distinct outlets (8 = 8+)">
-          <Columns data={(data?.size_hist ?? []).map((r: any) => ({ label: `${r.n}`, value: Number(r.stories) }))} unit="stories" />
+        <Card title="Outlets per story" hint="Live stories by number of distinct news outlets (0 = X posts only; 8 = 8+)">
+          <Columns data={(data?.size_hist ?? []).map((r: any) => ({ label: Number(r.n) === 0 ? "X only" : `${r.n}`, value: Number(r.stories) }))} unit="stories" />
         </Card>
         <Card title="Stories by section (24h)">
           <BarList rows={(data?.sections ?? []).map((r: any) => ({ label: r.section, value: Number(r.stories) }))} valueLabel="stories" />
